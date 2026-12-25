@@ -1,0 +1,6 @@
+{
+  "v": 1,
+  "updated": "2026-12-25",
+  "sprites": [],
+  "_schema": "When Epic releases new Sprites, append entries: {name, rarity: Rare|Epic|Legendary|Mythic, ability, ability_fr, variants: [..], new: true, icon: <cdn png url>}. The app merges any name not already in its baked catalog, fetches+caches the icon locally, and shows a toast. Bump v when you add."
+}
