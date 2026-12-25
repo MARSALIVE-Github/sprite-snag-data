@@ -1,6 +1,18 @@
 {
-  "v": 1,
+  "v": 2,
   "updated": "2026-12-25",
-  "sprites": [],
-  "_schema": "When Epic releases new Sprites, append entries: {name, rarity: Rare|Epic|Legendary|Mythic, ability, ability_fr, variants: [..], new: true, icon: <cdn png url>}. The app merges any name not already in its baked catalog, fetches+caches the icon locally, and shows a toast. Bump v when you add."
+  "sprites": [
+    {
+      "name": "Testbot",
+      "rarity": "Epic",
+      "ability": "A test bot from the sprite lab \u2014 proof that updates work!",
+      "ability_fr": "Un robot du labo des Sprites \u2014 la preuve que les mises \u00e0 jour fonctionnent !",
+      "variants": [
+        "Base"
+      ],
+      "new": true,
+      "icon": "https://raw.githubusercontent.com/MARSALIVE-Github/sprite-snag-data/main/testbot.png"
+    }
+  ],
+  "_schema": "Append new Fortnite sprites: {name, rarity: Rare|Epic|Legendary|Mythic, ability, ability_fr, variants:[..], new:true, icon: <url OR data: URI>}. App merges names not in its baked catalog, fetches+caches the icon, toasts. Bump v when adding."
 }
